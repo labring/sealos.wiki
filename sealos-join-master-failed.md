@@ -30,7 +30,7 @@ with maintenance client: context deadline exceeded
 $ kubectl get pods -n kube-system | grep etcd
 etcd-server501                                    1/1     Running   3          21d
 etcd-ubuntu                                       1/1     Running   0         21d
-$ kubectl exec -it etcd-ubuntu sh -n kube-system
+$ kubectl exec -n kube-system  -it etcd-ubuntu -- sh
 # export ETCDCTL_API=3
 # alias etcdctl='etcdctl --endpoints=https://127.0.0.1:2379 --cacert=/etc/kubernetes/pki/etcd/ca.crt --cert=/etc/kubernetes/pki/etcd/server.crt --key=/etc/kubernetes/pki/etcd/server.key'
 

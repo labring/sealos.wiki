@@ -1,1 +1,0 @@
-![](https://ftp.bmp.ovh/imgs/2019/08/c98ed0e45ec23d11.png)
